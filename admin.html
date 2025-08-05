@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adminka</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="images/logo.png" alt="logo" width="70px">
+        <h1>DON`T SLEEP!</h1>
+        <button>Profile</button>
+    </header>
+
+    <section class="hero">
+        <div class="three-block">
+            <div class="sessions">
+                <h3>Active Sessions</h3>
+                <div class="active-sessions">
+                    <div id="sessions-list" class="column-box"></div>
+                </div>
+            </div>
+
+            <div class="details">
+                <h3>Sessions Details</h3>
+                <div class="sessions-details">
+                    <div class="card-details">
+                        <img src="icons/credit-card.png" alt="card" width="24px">
+                        <p>Card Details</p>
+                    </div>
+                    <div class="card-info">
+                        <div>
+                            <p>Card Number</p>
+                        </div>
+                        <div>
+                            <p>Explry Date</p>
+                        </div>
+                        <div>
+                            <p>CVV</p>
+                        </div>
+                        <div>
+                            <p>Name</p>
+                        </div>
+                        <div>
+                            <p>BIN Information</p>
+                        </div>
+                        <div>
+                            <p>Country</p>
+                        </div>
+                        <div>
+                            <p>Additonal Info</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation-block">
+                    <h4>Navigation</h4>
+                    <div class="nav">
+                        <button class="land">Landing</button>
+                        <button class="pay">Payment</button>
+                        <button class="succ">Success</button>
+                        <button class="error">Error</button>
+                    </div>
+                </div>
+
+                <div class="auth">
+                    <h4>Authentication</h4>
+                    <div class="all-btn">
+                        <div class="four-btn">
+                            <button>OTP Auth</button>
+                            <button>PUSH Auth</button>
+                            <button>PIN Auth</button>
+                            <button>eCom Auth</button>
+                        </div>
+                        <button class="error-btn">Card Error</button>
+                    </div>
+                </div>
+
+                <div class="info-block">
+                    <div class="six-block">
+                        <div class="card">
+                            <div class="session-id">
+                                <img src="icons/key.png" alt="ключ" width="24px">
+                                <div class="text">
+                                    <p>Session ID</p>
+                                    <span id="session-id">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="ip-address">
+                                <img src="icons/globe.png" alt="интернет" width="24px">
+                                <div class="text">
+                                    <p>IP Address</p>
+                                    <span id="ip-address">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="current-page">
+                                <img src="icons/document.png" alt="файл" width="24px">
+                                <div class="text">
+                                    <p>Current Page</p>
+                                    <span id="current-page">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="landing-page">
+                                <img src="icons/browser.png" alt="файл" width="24px">
+                                <div class="text">
+                                    <p>Landing Page</p>
+                                    <span id="landing-page">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="created-at">
+                                <img src="icons/calendar.png" alt="файл" width="24px">
+                                <div class="text">
+                                    <p>Created At</p>
+                                    <span id="created-at">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="last-active">
+                                <img src="icons/clock.png" alt="файл" width="24px">
+                                <div class="text">
+                                    <p>Last Active</p>
+                                    <span id="last-active">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="user-agent">
+                            <img src="icons/diamond.png" alt="алмаз" width="24px">
+                            <div class="text">
+                                <p>User Agent</p>
+                                <span id="user-agent">-</span>
+                            </div>
+                        </div>
+                    </div>   
+                </div>
+
+            </div>
+
+            <div class="data">
+                <h3>Form Data</h3>
+                <p>Form Fields</p>
+                <div class="form-data" id="form-display">
+                    <p><strong>Product Price:</strong> <span class="copy-field" id="field-total-price">—</span></p>
+                    <p><strong>City:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>Country:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>First Name:</strong> <span class="copy-field" id="field-firstName">—</span></p>
+                    <p><strong>Sur Name:</strong> <span class="copy-field" id="field-surName">—</span></p>
+                    <p><strong>Email:</strong> <span class="copy-field" id="field-emailAddress">—</span></p>
+                    <p><strong>Address:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>OTP Code:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>SMS Code:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>Pin Code:</strong> <span class="copy-field" id="">—</span></p>
+                    <p><strong>Ecom Code:</strong> <span class="copy-field" id="">—</span></p>
+
+                    <div class="card-form">
+                        <h4>Card Details</h4>
+                        <p><strong>Bank:</strong> <span class="copy-field" id="">—</span></p>
+                        <p><strong>Country:</strong> <span class="copy-field" id="">—</span></p>
+                        <p><strong>Info:</strong> <span class="copy-field" id="">—</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="copy-toast" class="copy-toast">Скопировано</div>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script>
+    const socket = io('http://localhost:3000');
+    socket.emit('role', 'admin');
+
+    let selectedSessionId = null;
+
+    // 🔁 Обновление списка сессий
+    socket.on('updateSessions', (sessions) => {
+    const container = document.getElementById('sessions-list');
+    container.innerHTML = '';
+
+    Object.entries(sessions).forEach(([sessionId, session]) => {
+        const el = document.createElement('div');
+        el.className = 'session-item';
+
+        const status = session.online
+        ? '<span class="status online">🟢 Active</span>'
+        : '<span class="status offline">🔴 Inactive</span>';
+
+        el.innerHTML = `
+        ${status}<br>
+        <strong>ID:</strong> ${sessionId}<br>
+        <strong>Site:</strong> ${session.site}<br>
+        <strong>Page:</strong> ${session.page}<br>
+        <strong>Last:</strong> ${session.timestamp}
+        `;
+
+        el.addEventListener('click', () => {
+        // Подсветка
+        document.querySelectorAll('.session-item').forEach(item => item.classList.remove('selected'));
+        el.classList.add('selected');
+
+        selectedSessionId = sessionId;
+        socket.emit('select-session', { sessionId });
+        });
+
+        container.appendChild(el);
+    });
+    });
+
+    // 🟢 Заполнение средней колонки
+    socket.on('session-data', ({ sessionId, ip, site, page, lastActivity, ipInfo = {} }) => {
+    document.getElementById('session-id').textContent = sessionId || '-';
+    document.getElementById('ip-address').textContent = ip || '-';
+
+    const siteEl = document.querySelector('.landing-page span');
+    if (siteEl) siteEl.textContent = site || '-';
+
+    const pageEl = document.querySelector('.current-page span');
+    if (pageEl) pageEl.textContent = page || '-';
+
+    const lastEl = document.querySelector('.last-active span');
+    if (lastEl) lastEl.textContent = lastActivity || '-';
+
+    // IP Block
+    const ipBox = document.querySelector('.ip-address span');
+    if (ipBox) {
+        ipBox.innerHTML = `
+        <p>${ip || ipInfo.ip || '-'}</p>
+        ${ipInfo.flag ? `<p>${ipInfo.flag} ${ipInfo.country || ''}</p>` : ''}
+        ${ipInfo.city || ipInfo.region ? `<p>${ipInfo.city || ''}, ${ipInfo.region || ''}</p>` : ''}
+        ${ipInfo.org ? `<p>${ipInfo.org}</p>` : ''}
+        `;
+    }
+
+    // очищаем все поля формы
+    document.querySelectorAll('.form-data .copy-field').forEach(el => el.textContent = '—');
+    });
+
+    // 📌 Приём полей формы (отображается только если текущая сессия выбрана)
+    socket.on('updateFormField', ({ field, value, userId }) => {
+        if (userId !== selectedSessionId) return;
+        const fieldElement = document.getElementById(`field-${field}`);
+        if (fieldElement) fieldElement.textContent = value;
+    });
+
+    socket.on('ipInfo', ({ userId, ip, country, city, region, flag, org }) => {
+    if (userId !== selectedSessionId) return;
+
+    const ipBox = document.querySelector('.ip-address');
+    if (!ipBox) return;
+
+    ipBox.innerHTML = `
+        <p>${ip}</p>
+        ${flag ? `<p>${flag} ${country || ''}</p>` : ''}
+        ${region || city ? `<p>${city || ''}, ${region || ''}</p>` : ''}
+        ${org ? `<p>${org}</p>` : ''}
+    `;
+    });
+
+
+    // 💰 Общая цена
+    socket.on('totalPrice', ({ total, userId }) => {
+        if (userId !== selectedSessionId) return;
+        const el = document.getElementById('field-total-price');
+        if (el) el.textContent = total;
+    });
+    </script>
+
+    <script>
+    document.addEventListener('click', (e) => {
+    if (e.target.classList.contains('copy-field')) {
+        const text = e.target.textContent.trim();
+        if (text && text !== '—') {
+        navigator.clipboard.writeText(text).then(() => showCopyToast());
+        }
+    }
+    });
+
+    function showCopyToast() {
+    const toast = document.getElementById('copy-toast');
+    toast.classList.add('show');
+    clearTimeout(toast._timeout);
+    toast._timeout = setTimeout(() => {
+        toast.classList.remove('show');
+    }, 1500);
+    }
+    </script>
+
+
+
+</body>
+</html>

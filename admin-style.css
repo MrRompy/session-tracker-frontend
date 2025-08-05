@@ -1,0 +1,470 @@
+/* ========== Сброс и базовые настройки ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-main: 'Arial', sans-serif;
+  --color-primary: #f0f0f0;
+  --color-accent: #007bff;
+  --color-bg: #222;
+  --color-text: #f0f0f0;
+  --max-width: 1200px;
+}
+
+/* ========== Основные стили ========== */
+html, body {
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* ========== Контейнер ========== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ========== Типографика ========== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-accent);
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* ========== Изображения ========== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========== Списки ========== */
+ul, ol {
+  list-style: none;
+}
+
+/* ========== Формы ========== */
+input, textarea, button, select {
+  font-family: inherit;
+  font-size: 100%;
+  outline: none;
+}
+
+/* ========== Кнопки ========== */
+button {
+  cursor: pointer;
+  background-color: var(--color-accent);
+  color: white;
+  border: 1px solid rgba(216, 216, 216, 0.7);
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.7;
+}
+
+/* ========== Медиа-запросы (адаптив) ========== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+/* HEADER */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid gray;
+}
+
+/* HERO */
+
+.hero {
+  padding: 50px;
+}
+
+.three-block {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Active Sessions */
+
+.sessions {
+  display: flex;
+  flex-direction: column;
+  background: grey;
+  border-radius: 10px;
+  padding: 10px;
+  gap: 5px;
+}
+
+.sessions h3 {
+  border-bottom: 1px solid black;
+}
+
+.active-sessions {
+  height: 500px;
+  width: 400px;
+}
+
+/* Sessions Details */
+
+.details {
+  background: grey;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.details h3 {
+  border-bottom: 1px solid black;
+}
+
+.sessions-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5px;
+  height: 500px;
+  width: 100%;
+}
+
+.card-details {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-info {
+  background: #222;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.card-info p {
+  font-weight: bold;
+}
+
+.log-item {
+  background-color: #222;
+  color: #ddd;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  font-family: monospace;
+}
+
+
+.copy-field {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.copy-field:hover {
+  color: #00e676;
+}
+
+.copy-field.copied {
+  color: #4caf50;
+}
+
+
+/* Navigation Block */
+
+.nav {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+  justify-items: center;
+}
+
+.nav button {
+  width: 250px;
+  height: 40px;
+}
+
+.land {
+  background-color: rgb(70, 70, 70);
+}
+
+.pay {
+  background-color: rgb(70, 70, 70);
+}
+
+.succ {
+  background-color: rgb(0, 173, 0);
+}
+
+.error {
+  background-color: rgb(170, 0, 0);
+}
+
+/* Authentication Block */
+
+.auth {
+  margin-top: 10px;
+}
+
+.four-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 3px;
+}
+
+.four-btn button {
+  font-size: 14px;
+  width: 120px;
+  background-color: rgb(70, 70, 70);
+}
+
+.error-btn {
+  width: 100%;
+  background-color: rgb(170, 0, 0);
+}
+
+.all-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Info Block */
+
+
+
+.six-block {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.card {
+  background-color: #222;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(216, 216, 216, 0.7);
+  width: 100%;
+}
+
+/* Cards */
+
+.session-id {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.session-id img {
+  padding: 3px;
+  border-radius: 5px;
+  background: yellow;
+}
+
+.ip-address {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.ip-address img {
+  padding: 3px;
+  border-radius: 5px;
+  background: blue;
+}
+
+.current-page {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.current-page img {
+  padding: 3px;
+  border-radius: 5px;
+  background: purple;
+}
+
+.landing-page {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.landing-page img {
+  padding: 3px;
+  border-radius: 5px;
+  background: green;
+}
+
+.created-at {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.created-at img {
+  padding: 3px;
+  border-radius: 5px;
+  background: violet;
+}
+
+.last-active {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.last-active img {
+  padding: 3px;
+  border-radius: 5px;
+  background: brown;
+}
+
+.user-agent {
+  display: flex;
+  align-items: start;
+  height: 50px;
+  gap: 10px;
+}
+
+.user-agent img {
+  padding: 3px;
+  border-radius: 5px;
+  background: rgb(255, 103, 128);
+}
+
+/* FORM DATA */
+
+.data {
+  background: grey;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.data h3 {
+  border-bottom: 1px solid black;
+}
+
+.data p {
+  margin-top: 5px;
+}
+
+.form-data {
+  margin-top: 10px;
+  height: auto;
+  width: 400px;
+}
+
+.form-data p {
+  padding: 5px;
+  border-radius: 10px;
+  background: #222;
+}
+
+.card-form {
+  margin-top: 5px;
+}
+
+/* SESSIONS BLOCK */
+
+.session-item {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.session-item:hover {
+  transform: scale(1.02);
+  background-color: #292929;
+  border-color: #555;
+}
+
+.status {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.status.online {
+  color: #4caf50;
+}
+
+.status.offline {
+  color: #f44336;
+}
+
+/* Уведомление */
+
+.copy-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+.copy-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Выделение сессии */
+
+.session-item.selected {
+  background-color: #3d7ed3; /* светло-синий */
+  border-left: 4px solid #75aaff;
+}
